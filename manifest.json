@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.omar-ayman-ali.phone-lock",
+  "name": "Phone Lock",
+  "version": "1.0.0",
+  "author": "Omar Ali",
+  "license": "MIT",
+  "description": "Automatically lock the screen when your Bluetooth phone disconnects",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Phone Lock",
+    "description": "Lock screen when your Bluetooth phone disconnects",
+    "category": "Security",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

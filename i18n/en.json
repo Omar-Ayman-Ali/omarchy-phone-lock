@@ -1,0 +1,58 @@
+{
+  "title": "Phone Lock",
+  "status.off": "Auto-lock disabled",
+  "status.noDevice": "No phone selected",
+  "status.noAdapter": "No Bluetooth adapter found",
+  "status.bluetoothOff": "Bluetooth is off",
+  "status.armed": "Armed — locks on disconnect",
+  "status.waiting": "Waiting for phone to connect",
+  "status.countdown": "Locking soon",
+  "status.serviceUnavailable": "Phone Lock service unavailable",
+  "tooltip.off": "Phone Lock: disabled",
+  "tooltip.offDevice": "Phone Lock: disabled (%1)",
+  "tooltip.noDevice": "Phone Lock: click to choose a phone",
+  "tooltip.noAdapter": "Phone Lock: no Bluetooth adapter",
+  "tooltip.bluetoothOff": "Phone Lock: Bluetooth is off",
+  "tooltip.armed": "Phone Lock: armed for %1",
+  "tooltip.waiting": "Phone Lock: waiting for %1",
+  "tooltip.countdown": {
+    "one": "Phone Lock: %1 disconnected — locking in %2 second (right-click to cancel)",
+    "other": "Phone Lock: %1 disconnected — locking in %2 seconds (right-click to cancel)"
+  },
+  "countdown.seconds": {
+    "one": "%1s",
+    "other": "%1s"
+  },
+  "countdown.banner": {
+    "one": "%1 disconnected. Locking in %2 second.",
+    "other": "%1 disconnected. Locking in %2 seconds."
+  },
+  "section.devices": "Paired Bluetooth devices",
+  "section.delay": "Lock delay",
+  "section.options": "Options",
+  "device.connected": "Connected",
+  "device.disconnected": "Disconnected",
+  "device.battery": "%1% battery",
+  "device.armedHint": "Armed — screen will lock on disconnect",
+  "device.waitingHint": "Waiting — connect your phone to arm",
+  "prompt.selectDevice": "Select a paired phone below to arm auto-lock.",
+  "device.empty": "No paired Bluetooth devices found. Pair your phone in Bluetooth settings first.",
+  "device.emptyBluetoothOff": "Turn on Bluetooth to see paired devices.",
+  "action.cancel": "Cancel",
+  "action.lockNow": "Lock now",
+  "action.connect": "Connect",
+  "action.clear": "Clear",
+  "delay.instant": "0s",
+  "delay.seconds": "%1s",
+  "option.notify": "Notify before locking",
+  "option.lockOnAdapterOff": "Lock if Bluetooth turns off",
+  "notify.disconnectHeadline": "Phone disconnected",
+  "notify.disconnectBody": {
+    "one": "%1 moved away. Locking screen in %2 second.",
+    "other": "%1 moved away. Locking screen in %2 seconds."
+  },
+  "notify.cancelledHeadline": "Auto-lock cancelled",
+  "notify.cancelledBodyReconnected": "%1 reconnected.",
+  "notify.cancelledBodyManual": "Screen lock countdown was cancelled.",
+  "fallback.phone": "Phone"
+}
